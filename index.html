@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricardo Abuabara — Engineering Technology &amp; Operations</title>
+  <meta name="description" content="Ricardo Abuabara is an engineering technology student, operations leader, and software and hardware builder focused on embedded systems, CAD, and practical problem solving." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307090c'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%2334d399' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            base: '#07090c',
+            panel: '#0b0f14',
+            accent: { DEFAULT: '#34d399', soft: '#6ee7b7' }
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { color-scheme: dark; }
+    body { background-color: #07090c; }
+    ::selection { background: rgba(52, 211, 153, .28); color: #ffffff; }
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, .045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, .045) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 100%);
+      mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 100%);
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .rise { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+    .rise-1 { animation-delay: .06s; }
+    .rise-2 { animation-delay: .12s; }
+    .rise-3 { animation-delay: .18s; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-delay: 0ms !important;
+        transition-duration: .001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-base font-sans text-slate-200 antialiased">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#04120c]">Skip to content</a>
+
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-base/80 backdrop-blur-xl">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 lg:px-8" aria-label="Primary">
+      <a href="index.html" class="group flex items-center gap-3 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+        <span class="grid h-9 w-9 place-items-center rounded-xl border border-accent/30 bg-accent/10 font-mono text-[13px] font-semibold tracking-tight text-accent transition group-hover:border-accent/50 group-hover:bg-accent/15">RA</span>
+        <span class="sr-only">Ricardo Abuabara, Engineering &amp; Operations, home</span>
+        <span class="hidden leading-tight sm:block" aria-hidden="true">
+          <span class="block text-sm font-semibold text-white">Ricardo Abuabara</span>
+          <span class="block font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400">Engineering &amp; Operations</span>
+        </span>
+      </a>
+
+      <div class="hidden items-center gap-1 md:flex">
+        <a href="index.html" aria-current="page" class="rounded-lg border border-white/10 bg-white/[0.06] px-3 py-2 text-sm font-medium text-white">Home</a>
+        <a href="projects.html" class="rounded-lg border border-transparent px-3 py-2 text-sm font-medium text-slate-400 transition hover:bg-white/5 hover:text-white">Projects</a>
+        <a href="experience.html" class="rounded-lg border border-transparent px-3 py-2 text-sm font-medium text-slate-400 transition hover:bg-white/5 hover:text-white">Experience</a>
+        <a href="https://github.com/ningen2605" target="_blank" rel="noopener noreferrer" class="ml-3 inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3.5 py-2 text-sm font-medium text-slate-200 transition hover:border-accent/40 hover:bg-white/10 hover:text-white">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.921.678 1.856 0 1.34-.012 2.42-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+          GitHub
+        </a>
+      </div>
+
+      <button id="menu-btn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-slate-300 transition hover:border-white/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden border-t border-white/5 px-5 pb-4 pt-2 md:hidden">
+      <div class="mx-auto flex max-w-6xl flex-col gap-1">
+        <a href="index.html" aria-current="page" class="rounded-lg bg-white/[0.06] px-3 py-2.5 text-sm font-medium text-white">Home</a>
+        <a href="projects.html" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-400 transition hover:bg-white/5 hover:text-white">Projects</a>
+        <a href="experience.html" class="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-400 transition hover:bg-white/5 hover:text-white">Experience</a>
+        <a href="https://github.com/ningen2605" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2.5 text-sm font-medium text-slate-200 transition hover:border-accent/40 hover:text-white">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.921.678 1.856 0 1.34-.012 2.42-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div aria-hidden="true" class="hero-grid pointer-events-none absolute inset-0 opacity-70"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -top-48 left-1/2 h-[560px] w-[900px] -translate-x-1/2 rounded-full bg-accent/[0.07] blur-[120px]"></div>
+
+      <div class="relative mx-auto grid max-w-6xl gap-14 px-5 pb-20 pt-16 lg:grid-cols-12 lg:items-center lg:gap-10 lg:px-8 lg:pb-28 lg:pt-24">
+        <div class="lg:col-span-7">
+          <p class="rise inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-300">
+            <span class="relative flex h-1.5 w-1.5">
+              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60"></span>
+              <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent"></span>
+            </span>
+            Hardware &middot; Software &middot; Operations
+          </p>
+
+          <h1 class="rise rise-1 mt-6 text-4xl font-bold tracking-[-0.035em] text-white sm:text-5xl lg:text-6xl">
+            Ricardo <span class="bg-gradient-to-r from-accent via-emerald-200 to-sky-300 bg-clip-text text-transparent">Abuabara</span>
+          </h1>
+
+          <p class="rise rise-1 mt-5 text-base font-medium text-slate-300 sm:text-lg">
+            Engineering Technology Student <span class="mx-1 text-slate-600">&bull;</span> Operations Leader <span class="mx-1 text-slate-600">&bull;</span> Software &amp; Hardware Builder
+          </p>
+
+          <p class="rise rise-2 mt-6 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
+            I study engineering technology while leading automotive service operations and evaluating AI-generated code remotely. My work sits at the intersection of embedded systems, CAD, and software &mdash; practical builds that make real operations run better.
+          </p>
+
+          <div class="rise rise-2 mt-8 flex flex-wrap items-center gap-3">
+            <a href="projects.html" class="group inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-[#04120c] transition hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 focus-visible:ring-offset-2 focus-visible:ring-offset-base">
+              View projects
+              <svg class="h-4 w-4 transition group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="experience.html" class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-accent/40 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+              Experience
+            </a>
+            <a href="https://github.com/ningen2605" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl px-2 py-3 text-sm font-medium text-slate-300 transition hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.921.678 1.856 0 1.34-.012 2.42-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              github.com/ningen2605
+            </a>
+          </div>
+
+          <div class="rise rise-3 mt-9 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-400">
+            <span>Embedded systems</span>
+            <span>CAD &amp; 3D modeling</span>
+            <span>Operations leadership</span>
+          </div>
+        </div>
+
+        <div class="rise rise-2 lg:col-span-5">
+          <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-panel/70 p-6 shadow-2xl shadow-black/40 backdrop-blur">
+            <div aria-hidden="true" class="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-accent/60 to-transparent"></div>
+
+            <div class="flex items-center gap-4">
+              <div class="grid h-16 w-16 shrink-0 place-items-center rounded-2xl border border-accent/30 bg-gradient-to-br from-accent/25 to-sky-400/10 font-mono text-xl font-semibold text-accent">RA</div>
+              <div class="min-w-0">
+                <p class="truncate text-sm font-semibold text-white">Ricardo Abuabara</p>
+                <p class="mt-0.5 text-xs leading-relaxed text-slate-400">Engineering Technology @ DeVry University</p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center gap-2 rounded-lg border border-accent/20 bg-accent/[0.07] px-3 py-2">
+              <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+              <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-accent">B.S. in progress &middot; Virginia</p>
+            </div>
+
+            <dl class="mt-6 space-y-3.5 border-t border-white/5 pt-5 text-sm">
+              <div class="flex items-start justify-between gap-5">
+                <dt class="text-slate-400">Focus</dt>
+                <dd class="text-right text-slate-300">Embedded systems &amp; software</dd>
+              </div>
+              <div class="flex items-start justify-between gap-5">
+                <dt class="text-slate-400">Foundation</dt>
+                <dd class="text-right text-slate-300">A.S. Computer Science &amp; Computer Engineering</dd>
+              </div>
+              <div class="flex items-start justify-between gap-5">
+                <dt class="text-slate-400">Toolkit</dt>
+                <dd class="text-right text-slate-300">C++ &middot; Python &middot; Inventor</dd>
+              </div>
+            </dl>
+
+            <div class="mt-6 rounded-xl border border-white/5 bg-white/[0.03] p-4">
+              <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">Currently</p>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-300">Assistant Manager at NTB &middot; Remote AI data &amp; code evaluator</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="border-t border-white/5 py-20 sm:py-24">
+      <div class="mx-auto max-w-6xl px-5 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-12 lg:gap-16">
+          <div class="lg:col-span-4">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">01 &mdash; About me</p>
+            <h2 class="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">Engineering with an operator&rsquo;s mindset.</h2>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div class="space-y-5 text-base leading-relaxed text-slate-400">
+              <p>
+                I&rsquo;m pursuing a <span class="text-slate-200">B.S. in Engineering Technology at DeVry University</span>, building on an <span class="text-slate-200">A.S. in Computer Science and Computer Engineering from Montgomery College</span>. I currently work as an Assistant Manager in automotive service operations and as a remote AI data and code evaluator.
+              </p>
+              <p>
+                My focus is bridging hardware, CAD, and software development to solve real operational problems. Whether I&rsquo;m programming an ESP32, modeling an assembly in Autodesk Inventor, or rebuilding a workflow behind the counter, I care about systems that are understandable, reliable, and genuinely useful.
+              </p>
+            </div>
+
+            <blockquote class="relative mt-8 overflow-hidden rounded-2xl border border-accent/20 bg-gradient-to-br from-accent/[0.09] to-transparent p-6 sm:p-7">
+              <div aria-hidden="true" class="absolute inset-y-0 left-0 w-px bg-gradient-to-b from-accent/70 via-accent/30 to-transparent"></div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-accent">Mission</p>
+              <p class="mt-3 text-lg font-medium leading-relaxed text-slate-100 sm:text-xl">
+                Combine hands-on engineering, software development, and operational leadership to build practical systems and solve real-world problems efficiently.
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="border-t border-white/5 py-20 sm:py-24">
+      <div class="mx-auto max-w-6xl px-5 lg:px-8">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">02 &mdash; Core skills</p>
+            <h2 class="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">The toolkit behind the work.</h2>
+          </div>
+          <p class="max-w-sm text-sm leading-relaxed text-slate-400 sm:text-right">Software, hardware, and the operational judgment to connect them.</p>
+        </div>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-3">
+          <article class="group rounded-2xl border border-white/10 bg-panel/60 p-6 transition duration-300 hover:-translate-y-0.5 hover:border-accent/30 hover:bg-panel">
+            <div class="flex items-center gap-3">
+              <span class="grid h-10 w-10 place-items-center rounded-xl border border-accent/20 bg-accent/10 text-accent">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+              </span>
+              <h3 class="text-base font-semibold text-white">Programming &amp; Tools</h3>
+            </div>
+            <ul class="mt-5 flex flex-wrap gap-2">
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Python</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">C++</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">C#</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">SQL</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Git / GitHub</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">VS Code</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Visual Studio</li>
+            </ul>
+          </article>
+
+          <article class="group rounded-2xl border border-white/10 bg-panel/60 p-6 transition duration-300 hover:-translate-y-0.5 hover:border-accent/30 hover:bg-panel">
+            <div class="flex items-center gap-3">
+              <span class="grid h-10 w-10 place-items-center rounded-xl border border-accent/20 bg-accent/10 text-accent">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+              </span>
+              <h3 class="text-base font-semibold text-white">Hardware &amp; CAD</h3>
+            </div>
+            <ul class="mt-5 flex flex-wrap gap-2">
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Arduino</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">ESP32</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Autodesk Inventor</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Creo</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Blender</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Wokwi</li>
+            </ul>
+          </article>
+
+          <article class="group rounded-2xl border border-white/10 bg-panel/60 p-6 transition duration-300 hover:-translate-y-0.5 hover:border-accent/30 hover:bg-panel">
+            <div class="flex items-center gap-3">
+              <span class="grid h-10 w-10 place-items-center rounded-xl border border-accent/20 bg-accent/10 text-accent">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <h3 class="text-base font-semibold text-white">Operations &amp; Leadership</h3>
+            </div>
+            <ul class="mt-5 flex flex-wrap gap-2">
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Team training</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Workflow management</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Automotive diagnostics</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">POS / cash office</li>
+              <li class="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[11px] text-slate-300">Technical documentation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="pb-20 sm:pb-24">
+      <div class="mx-auto max-w-6xl px-5 lg:px-8">
+        <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-accent/[0.12] via-panel to-panel p-8 sm:p-12">
+          <div aria-hidden="true" class="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-accent/10 blur-[80px]"></div>
+          <div class="relative flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-xl">
+              <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">Next</p>
+              <h2 class="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-4xl">See how the pieces connect.</h2>
+              <p class="mt-4 text-base leading-relaxed text-slate-400">Explore the builds, the engineering decisions behind them, and the operations experience that shapes how I work.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="projects.html" class="group inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-[#04120c] transition hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 focus-visible:ring-offset-2 focus-visible:ring-offset-base">
+                Projects
+                <svg class="h-4 w-4 transition group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="experience.html" class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-accent/40 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">Experience</a>
+              <a href="https://github.com/ningen2605" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-accent/40 hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.921.678 1.856 0 1.34-.012 2.42-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/5">
+    <div class="mx-auto max-w-6xl px-5 py-10 lg:px-8">
+      <div class="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+            <span class="grid h-8 w-8 place-items-center rounded-lg border border-accent/30 bg-accent/10 font-mono text-[11px] font-semibold text-accent">RA</span>
+            <span class="sr-only">Ricardo Abuabara, home</span>
+            <span class="text-sm font-semibold text-white" aria-hidden="true">Ricardo Abuabara</span>
+          </a>
+          <p class="mt-3 max-w-xs text-sm leading-relaxed text-slate-400">Engineering technology student, operations leader, and builder of practical software and hardware systems.</p>
+        </div>
+        <nav class="flex flex-wrap gap-x-8 gap-y-3 text-sm" aria-label="Footer">
+          <a href="index.html" class="text-slate-400 transition hover:text-white">Home</a>
+          <a href="projects.html" class="text-slate-400 transition hover:text-white">Projects</a>
+          <a href="experience.html" class="text-slate-400 transition hover:text-white">Experience</a>
+          <a href="https://github.com/ningen2605" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-400 transition hover:text-white">
+            GitHub
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </nav>
+      </div>
+      <div class="mt-8 flex flex-col gap-2 border-t border-white/5 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; 2026 Ricardo Abuabara. All rights reserved.</p>
+        <p class="font-mono text-[10px] uppercase tracking-[0.16em]">Built with HTML &amp; Tailwind CSS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const button = document.getElementById('menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('icon-open');
+      const closeIcon = document.getElementById('icon-close');
+
+      function setMenu(open) {
+        menu.classList.toggle('hidden', !open);
+        button.setAttribute('aria-expanded', String(open));
+        openIcon.classList.toggle('hidden', open);
+        closeIcon.classList.toggle('hidden', !open);
+      }
+
+      button.addEventListener('click', function () {
+        setMenu(menu.classList.contains('hidden'));
+      });
+
+      menu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () { setMenu(false); });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !menu.classList.contains('hidden')) {
+          setMenu(false);
+          button.focus();
+        }
+      });
+
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 768) setMenu(false);
+      });
+    })();
+  </script>
+</body>
+</html>
