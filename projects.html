@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — Ricardo Abuabara</title>
-  <meta name="description" content="Engineering projects by Ricardo Abuabara: an ESP32 traffic and crosswalk system, a CHIP-8 virtual machine, an AI resume tailoring app, and CAD assemblies." />
+  <meta name="description" content="Engineering projects by Ricardo Abuabara: an ESP32 traffic and crosswalk system, a smart home prototype, a CHIP-8 virtual machine, an AI resume tailoring app, and CAD assemblies, with full project presentations." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307090c'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%2334d399' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -133,6 +133,10 @@
                 <span class="text-sm text-slate-400">Selected builds</span>
                 <span class="font-mono text-sm text-accent">04</span>
               </div>
+              <a href="#presentations" class="mt-1 flex items-center justify-between rounded-lg py-1 text-sm text-slate-400 transition hover:text-white">
+                <span>Project decks</span>
+                <span class="font-mono text-sm text-accent">02 &darr;</span>
+              </a>
             </div>
           </div>
         </div>
@@ -157,7 +161,7 @@
               </ul>
             </div>
             <h2 class="mt-5 text-xl font-semibold leading-snug tracking-tight text-white">ESP32 &amp; Arduino Smart Traffic and Crosswalk System</h2>
-            <p class="mt-3 text-sm leading-relaxed text-slate-400">A sensor-driven intersection controller that coordinates vehicle signals and a pedestrian crosswalk, with live status on an I2C display and MQTT telemetry.</p>
+            <p class="mt-3 text-sm leading-relaxed text-slate-400">An ESP32 intersection controller with dual signal sets, a pedestrian crosswalk, an I2C countdown display, and MQTT emergency override from a phone.</p>
             <dl class="mt-auto space-y-4 border-t border-white/5 pt-6 text-sm">
               <div>
                 <dt class="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">Objective</dt>
@@ -165,11 +169,11 @@
               </div>
               <div>
                 <dt class="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">Engineering focus</dt>
-                <dd class="mt-1.5 leading-relaxed text-slate-300">Embedded C++ firmware, finite-state signal logic, I2C LCD feedback, and MQTT messaging for remote monitoring.</dd>
+                <dd class="mt-1.5 leading-relaxed text-slate-300">Embedded C++ firmware, finite-state signal logic, hardware interrupts, I2C LCD feedback, and MQTT messaging for remote emergency override.</dd>
               </div>
               <div>
                 <dt class="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">Outcome</dt>
-                <dd class="mt-1.5 leading-relaxed text-slate-300">A working prototype that handles normal traffic cycles, pedestrian requests, and safe all-stop transitions.</dd>
+                <dd class="mt-1.5 leading-relaxed text-slate-300">A working prototype with synchronized intersections, a 10-second walk cycle, audible and visual alerts, and smartphone emergency control.</dd>
               </div>
             </dl>
           </article>
@@ -258,6 +262,84 @@
                 <dd class="mt-1.5 leading-relaxed text-slate-300">Complete assembly models and drawing sets that communicate how each part fits and how the design can be built.</dd>
               </div>
             </dl>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Project presentations -->
+    <section id="presentations" class="pb-16 sm:pb-20">
+      <div class="mx-auto max-w-6xl px-5 lg:px-8">
+        <div class="flex flex-col gap-4 border-t border-white/5 pt-12 sm:flex-row sm:items-end sm:justify-between">
+          <div class="max-w-2xl">
+            <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">Presentations</p>
+            <h2 class="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl">Project decks &amp; walkthroughs.</h2>
+            <p class="mt-3 text-sm leading-relaxed text-slate-400">Two hardware builds documented end to end &mdash; wiring, code, test results, and the engineering reasoning behind each decision.</p>
+          </div>
+          <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-slate-400">02 decks</p>
+        </div>
+
+        <div class="mt-8 grid gap-5 lg:grid-cols-2">
+
+          <!-- Smart Home deck -->
+          <article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-panel/60 transition duration-300 hover:-translate-y-0.5 hover:border-accent/30 hover:bg-panel">
+            <a href="https://docs.google.com/presentation/d/1s2SuEnJrWI-JrPYtMkR7aUKcSKG5VN9Df8WmrD-ZChY/present" target="_blank" rel="noopener noreferrer" class="relative block overflow-hidden border-b border-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent/60">
+              <img src="assets/presentations/smart-home-prototype.webp" alt="Arduino smart home prototype on a breadboard with an ultrasonic distance sensor, piezo buzzer, and status LEDs." width="1280" height="720" loading="lazy" decoding="async" class="aspect-video w-full object-cover transition duration-500 group-hover:scale-[1.02]" />
+              <span class="absolute right-3 top-3 rounded-full border border-white/15 bg-black/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-accent backdrop-blur">Slides</span>
+            </a>
+            <div class="flex flex-1 flex-col p-6 sm:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="font-mono text-xs text-accent">CEIS101</span>
+                <ul class="flex flex-wrap justify-end gap-1.5">
+                  <li class="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[10px] text-slate-300">Arduino</li>
+                  <li class="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[10px] text-slate-300">Tinkercad</li>
+                  <li class="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[10px] text-slate-300">Sensors</li>
+                </ul>
+              </div>
+              <h3 class="mt-4 text-xl font-semibold leading-snug tracking-tight text-white">Smart Home Security Prototype</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-400">An Arduino intrusion monitor that watches door status and proximity, then triggers LED and piezo alerts when the state changes.</p>
+              <div class="mt-auto flex flex-wrap items-center gap-3 pt-6">
+                <a href="https://docs.google.com/presentation/d/1s2SuEnJrWI-JrPYtMkR7aUKcSKG5VN9Df8WmrD-ZChY/present" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-[#04120c] transition hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 focus-visible:ring-offset-2 focus-visible:ring-offset-base">
+                  View slides
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://sites.google.com/view/cardoslime/home/smart-home-prototype" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 px-4 py-2.5 text-sm text-slate-300 transition hover:border-accent/30 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+                  Project page
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Traffic Light deck -->
+          <article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-panel/60 transition duration-300 hover:-translate-y-0.5 hover:border-accent/30 hover:bg-panel">
+            <a href="https://docs.google.com/presentation/d/1VEfnHS09sMoZv0ZBJrILsT3ifn0EcWM53xrkFAaqSds/present" target="_blank" rel="noopener noreferrer" class="relative block overflow-hidden border-b border-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent/60">
+              <img src="assets/presentations/traffic-light-system.webp" alt="ESP32 traffic light prototype with two synchronized sets of red, yellow, and green LEDs wired on a breadboard." width="1280" height="720" loading="lazy" decoding="async" class="aspect-video w-full object-cover transition duration-500 group-hover:scale-[1.02]" />
+              <span class="absolute right-3 top-3 rounded-full border border-white/15 bg-black/60 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-accent backdrop-blur">Slides</span>
+            </a>
+            <div class="flex flex-1 flex-col p-6 sm:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="font-mono text-xs text-accent">CEIS114</span>
+                <ul class="flex flex-wrap justify-end gap-1.5">
+                  <li class="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[10px] text-slate-300">ESP32</li>
+                  <li class="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[10px] text-slate-300">MQTT</li>
+                  <li class="rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 font-mono text-[10px] text-slate-300">I2C LCD</li>
+                </ul>
+              </div>
+              <h3 class="mt-4 text-xl font-semibold leading-snug tracking-tight text-white">Traffic Light &amp; Pedestrian Crosswalk System</h3>
+              <p class="mt-3 text-sm leading-relaxed text-slate-400">An ESP32 intersection controller with dual signal sets, a pedestrian crosswalk cycle, an I2C status display, and MQTT emergency override.</p>
+              <div class="mt-auto flex flex-wrap items-center gap-3 pt-6">
+                <a href="https://docs.google.com/presentation/d/1VEfnHS09sMoZv0ZBJrILsT3ifn0EcWM53xrkFAaqSds/present" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-[#04120c] transition hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60 focus-visible:ring-offset-2 focus-visible:ring-offset-base">
+                  View slides
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://sites.google.com/view/cardoslime/home/traffic-light-system" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 px-4 py-2.5 text-sm text-slate-300 transition hover:border-accent/30 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/60">
+                  Project page
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
           </article>
 
         </div>
